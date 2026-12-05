@@ -1,0 +1,51 @@
+@startsalt wireframe-mobile
+{
+  {
+    [=] "Iskander S." [KK]|[RU]|[EN]
+  }
+  ---
+  {
+    ^Intro^
+    "Short introduction text"
+  }
+  ---
+  {
+    ^Education^
+    "KBTU - CSS, 3rd year"
+    "Previous HS: Joo HS, Almaty"
+  }
+  ---
+  {
+    ^Subjects^
+    "OOP, Programming Principles I & II"
+  }
+  ---
+  {
+    ^Activities^
+    "Drawing, swimming, music"
+    "1st place - local swimming competition"
+  }
+  ---
+  {
+    ^Projects^
+    [Snake -> GitHub]
+    [Tetris -> GitHub]
+  }
+  ---
+  {
+    ^Plans^
+    "Master's abroad (Canada), backend + Java/C#"
+  }
+  ---
+  {
+    ^Contact^
+    "i_sabalakov@kbtu.kz"
+  }
+}
+
+note
+  [=] is the mobile menu button, data-testid="menu".
+  Tapping it reveals the KK/RU/EN language buttons and
+  (if the nav is collapsed) the section links.
+end note
+@endsalt

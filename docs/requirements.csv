@@ -1,0 +1,31 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch the site language between Kazakh, Russian and English on the main page",high,1
+FR-02,FR,,Visitor can view a Home/intro section with a short introduction and the language selector,high,1
+FR-03,FR,,"Visitor can view an Education section (KBTU, major, year, previous high school)",high,1
+FR-04,FR,,Visitor can view a Completed subjects / learning portfolio section,medium,2
+FR-05,FR,,"Visitor can view a Hobbies, achievements and extracurricular activities section",medium,1
+FR-06,FR,,Visitor can view a Projects section with links to the student's public GitHub repositories,high,1
+FR-07,FR,,Visitor can view a Future study/career plans section,medium,2
+FR-08,FR,,Visitor can view a Contact section with a safe contact method and a short privacy statement,high,2
+FR-09,FR,,Visitor sees a consistent navigation menu present on the page in every language,high,1
+FR-10,FR,,Visitor on a mobile-width screen can open a mobile menu exposing the same navigation links,medium,2
+NFR-01,NFR,,Responsiveness: the page shows no horizontal scrolling at 375px viewport width,high,2
+NFR-02,NFR,,Usability: navigation labels and terminology stay consistent across all three languages,high,2
+NFR-03,NFR,,Accessibility: every image has non-empty alt text and the page uses semantic HTML landmarks,high,1
+NFR-04,NFR,,"Privacy: no phone number, home address, grades or documents appear anywhere on the public site",high,2
+NFR-05,NFR,,Security: the deployed site is served only over HTTPS and the repository contains no secrets or credentials,high,2
+NFR-06,NFR,,Performance: total page weight stays light enough to be interactive quickly on a typical mobile connection,medium,2
+NFR-07,NFR,,Maintainability: translation strings are kept separate from HTML markup and CSS so content can be edited without touching layout code,medium,1
+US-01,US,FR-01,"As a visitor, I want to switch the page language, so that I can read the site in Kazakh, Russian or English",high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all visible text switches to Russian and <html lang> becomes ""ru""",high,1
+AC-02,AC,US-01,"Given the home page, When I select KK, Then all visible text switches to Kazakh and <html lang> becomes ""kk""",high,2
+US-02,US,FR-03,"As a visitor, I want to see Iskander's education background, so that I understand his academic path",high,1
+AC-03,AC,US-02,"Given the home page, When I scroll to the Education section, Then KBTU, the major ""Computer Systems and Software"" and the previous high school are shown correctly in the selected language",high,1
+US-03,US,FR-06,"As a visitor, I want to see Iskander's projects, so that I can judge his practical skills",high,1
+AC-04,AC,US-03,"Given the Projects section, When I click a project link, Then the browser opens the correct public GitHub repository in a new tab",high,1
+US-04,US,FR-08,"As a visitor, I want a safe way to contact Iskander, so that I can reach out without exposing his private information",high,2
+AC-05,AC,US-04,"Given the Contact section, When I click the email contact link, Then my mail client opens a new message addressed to the published contact email",high,2
+US-05,US,FR-10,"As a mobile visitor, I want a working menu, so that I can navigate the site without horizontal scrolling or a broken layout",medium,2
+AC-06,AC,US-05,"Given a 375px wide screen, When I open the menu button, Then the navigation links are shown without any horizontal page scrolling",medium,2
+US-06,US,FR-05,"As a visitor, I want to see Iskander's hobbies and achievements, so that I get a fuller picture of him beyond academics",medium,1
+AC-07,AC,US-06,"Given the Hobbies and Achievements section, When I read it in any of the three languages, Then the swimming competition achievement and the listed hobbies are shown with consistent wording",medium,1

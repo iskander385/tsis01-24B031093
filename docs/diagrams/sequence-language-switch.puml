@@ -1,0 +1,22 @@
+@startuml language-switch
+title Sequence - language switching mechanism
+
+actor Visitor
+participant "Language button\n(data-testid=lang-*)" as Btn
+participant "i18n.js" as I18n
+participant "Translation data\n(lang-kk/ru/en.js)" as Data
+participant "DOM" as DOM
+participant "localStorage" as LS
+
+Visitor -> Btn: click (e.g. lang-ru)
+Btn -> I18n: setLanguage("ru")
+I18n -> Data: read strings for "ru"
+Data --> I18n: translation map
+I18n -> DOM: update text content of every\n[data-i18n] element
+I18n -> DOM: set <html lang="ru">
+I18n -> LS: save preferred language = "ru"
+Visitor -> Visitor: reloads page later
+I18n -> LS: read preferred language
+LS --> I18n: "ru"
+I18n -> DOM: apply "ru" on load
+@enduml

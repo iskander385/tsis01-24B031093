@@ -1,0 +1,36 @@
+@startsalt wireframe-desktop
+{
+  {* Home/Intro | Education | Subjects | Activities | Projects | Plans | Contact
+   [KK] | [RU] | [EN] }
+  ---
+  {
+    {
+      ^Intro section^
+      "Short introduction text about Iskander, KBTU student."
+    }
+  }
+  ---
+  {
+    {
+      ^Education^
+      "KBTU - Computer Systems and Software, 3rd year"
+      "Previous high school: Joo high school, Almaty"
+    }
+  }
+  ---
+  {
+    {
+      ^Projects^
+      [Snake (Python) -> GitHub] | [Tetris (Python) -> GitHub]
+    }
+  }
+  ---
+  {
+    {
+      ^Contact / Privacy^
+      "Email: i_sabalakov@kbtu.kz"
+      "Short privacy statement"
+    }
+  }
+}
+@endsalt

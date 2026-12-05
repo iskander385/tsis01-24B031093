@@ -1,0 +1,27 @@
+@startuml component-architecture
+title Component diagram - static site architecture
+
+package "src/" {
+  [index.html] as HTML
+  [styles.css] as CSS
+  [i18n.js] as I18N
+  [lang-en.js] as LEN
+  [lang-ru.js] as LRU
+  [lang-kk.js] as LKK
+  [main.js] as MAIN
+}
+
+database "Browser localStorage" as LS
+
+[InfinityFree hosting (HTTPS)] as Host
+
+HTML ..> CSS : links
+HTML ..> I18N : script
+HTML ..> MAIN : script
+I18N ..> LEN : loads
+I18N ..> LRU : loads
+I18N ..> LKK : loads
+I18N ..> LS : read/write language preference
+MAIN ..> I18N : calls setLanguage() on button click / mobile menu toggle
+HTML --> Host : uploaded as static files (htdocs)
+@enduml

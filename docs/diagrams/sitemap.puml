@@ -1,0 +1,30 @@
+@startuml sitemap
+title Sitemap - single-page site with anchored sections
+
+rectangle "index.html" as Home {
+  rectangle "#intro" as Intro
+  rectangle "#education" as Education
+  rectangle "#subjects" as Subjects
+  rectangle "#activities" as Activities
+  rectangle "#projects" as Projects
+  rectangle "#plans" as Plans
+  rectangle "#contact" as Contact
+  rectangle "#privacy" as Privacy
+}
+
+Home --> Intro
+Home --> Education
+Home --> Subjects
+Home --> Activities
+Home --> Projects
+Home --> Plans
+Home --> Contact
+Home --> Privacy
+
+note right of Home
+  One physical page (index.html).
+  Nav links are in-page anchors to each
+  data-section block. Same structure is
+  reused for kk / ru / en content.
+end note
+@enduml
