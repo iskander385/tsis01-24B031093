@@ -32,8 +32,11 @@ case-sensitivity and asset paths behave differently on shared hosting than on my
 
 ## Remaining limitations
 
-_Fill in honestly once deployed: any InfinityFree throttling observed, any section that
-reads better in one language than another, anything postponed to a later iteration._
+InfinityFree as a free hosting website is limited and, therefore, is quite limited in its
+possibilities. The domain name remains as something that I, as a user, do not have full control
+over. Update speed of the website is also slow and unintuitive, as any uploaded updates do not
+project immediately. At this stage of the project, there are not any pictures included, as i
+did not feel safe uploading my own face, or my artworks to either claude.ai or bolt.new.
 
 ## Next improvement
 
