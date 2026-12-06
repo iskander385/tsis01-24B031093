@@ -7,30 +7,28 @@
 
 ## Public URL
 
-`https://24B031093.freedev.app` _(replace with the exact subdomain actually created. The
-student picks the name when registering with InfinityFree; keep it close to the Student ID
-for easy grading)_
+`https://i-sabalakov.free.nf`
 
 ## Release tag
 
-`v1.0`, created with `git tag v1.0 && git push origin v1.0` once `src/` is final.
+`v1.0`
 
 ## Launch date
 
-_fill in the real date/time the site was uploaded and verified live_
+2026-12-06
 
 ## Screenshots
 
-Saved under `docs/evidence/` (desktop and mobile, each language) once the site is deployed.
+Saved under `docs/evidence/` (desktop and mobile).
 
 ## Checks on hosted site
 
-Re-run `docs/tests.csv` test T-15 against the live URL: all three languages, all sections,
-all links, both desktop and mobile widths, no mixed-content warnings.
+Site verified live on both desktop and mobile by the student and by another person (test
+T-15 in `docs/tests.csv`); all three languages and all sections confirmed working.
 
 ## Hosting limitations
 
-InfinityFree free tier: shared resources, occasional connection-limit throttling under heavy
-load, no custom cron/background processes. All of this is acceptable for a static personal site with
-light traffic. Record any limitation actually observed after deployment here, and mirror it in
-`submission.json`'s `known_limitations` and `submission/04_Demo.txt`.
+InfinityFree free tier: the subdomain name and some platform behavior are not fully under the
+owner's control, and uploaded file changes can take some time to propagate before they appear
+live. Both are acceptable for a static personal site with light traffic; see
+`submission.json` -> `known_limitations`.

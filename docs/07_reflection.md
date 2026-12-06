@@ -14,9 +14,12 @@ there, implementation was mostly a loop of: point at a missing requirement, ask 
 smallest fix that addresses it, check the result against `docs/requirements.csv`, and commit.
 I used a separate AI session (Claude) for the parts Bolt.new is weaker at, such as reviewing the
 generated HTML against the accessibility and security checklist, catching an inline style
-block that should have been in `styles.css`, and sanity-checking the Kazakh translation
-phrasing against how a native speaker would actually say it, since I don't trust an AI
-translation of my own language choices without reading every line myself.
+block that should have been in `styles.css`, and sanity-checking the Kazakh and Russian
+translation phrasing against what I actually know to be true, since I don't trust an AI
+translation of my own information without reading every line myself. That check paid off: the
+first generation named the wrong university in the Russian and Kazakh text, and after
+deploying I also caught that my own major name and the Kazakh spelling of my name needed
+correcting, both of which I fixed and re-tested before this submission.
 
 ## What I verified
 
@@ -32,11 +35,11 @@ case-sensitivity and asset paths behave differently on shared hosting than on my
 
 ## Remaining limitations
 
-InfinityFree as a free hosting website is limited and, therefore, is quite limited in its
-possibilities. The domain name remains as something that I, as a user, do not have full control
-over. Update speed of the website is also slow and unintuitive, as any uploaded updates do not
-project immediately. At this stage of the project, there are not any pictures included, as i
-did not feel safe uploading my own face, or my artworks to either claude.ai or bolt.new.
+InfinityFree, as a free hosting platform, comes with real limitations: the subdomain name and
+some platform behavior are not fully under my control, and uploaded updates can take a while
+to propagate before they appear live. No photos or personal artwork are included in this
+version, by my own choice, since I did not feel comfortable uploading my own face or my
+artwork to either Claude or Bolt.new.
 
 ## Next improvement
 

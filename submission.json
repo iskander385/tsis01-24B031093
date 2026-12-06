@@ -2,7 +2,7 @@
   "student_id": "24B031093",
   "full_name": "Sabalakov Iskander",
   "group": "Tue, 13 - 16",
-  "site_url": "https://24B031093.freedev.app",
+  "site_url": "https://i-sabalakov.free.nf",
   "repo_url": "https://github.com/iskander385/tsis01-24B031093",
   "release_tag": "v1.0",
   "vibe_platform": "Bolt.new",
@@ -13,5 +13,9 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Free InfinityFree hosting: the subdomain name and some platform behavior are not fully under the owner's control.",
+    "Updates uploaded to InfinityFree can take some time to appear; this is a hosting-side propagation delay, not a site bug.",
+    "No photos or personal artwork are published, by the student's own choice, to avoid sharing them with third-party AI/vibe-coding tools."
+  ]
 }
