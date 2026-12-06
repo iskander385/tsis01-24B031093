@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sabalakov Iskander, Portfolio</title>
+    <meta name="description" content="Personal portfolio of Sabalakov Iskander, a Computer Systems and Software student at KBTU." />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="lang-kk.js"></script>
+    <script src="lang-ru.js"></script>
+    <script src="lang-en.js"></script>
+    <script src="i18n.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-toggle" data-testid="menu" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <div class="nav-inner" id="nav-links">
+          <ul class="nav-links">
+            <li><a href="#intro" data-i18n="nav.intro">Intro</a></li>
+            <li><a href="#education" data-i18n="nav.education">Education</a></li>
+            <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+            <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+          </ul>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" data-testid="lang-kk" data-lang="kk">KK</button>
+            <button type="button" data-testid="lang-ru" data-lang="ru">RU</button>
+            <button type="button" data-testid="lang-en" data-lang="en" class="active">EN</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="intro" data-section="intro" class="hero">
+        <p class="hero-eyebrow" data-i18n="intro.eyebrow">Personal portfolio</p>
+        <h1 data-i18n="intro.name">Sabalakov Iskander</h1>
+        <p class="hero-status" data-i18n="intro.status">3rd-year student at KBTU, majoring in Computer Systems and Software</p>
+      </section>
+
+      <section id="education" data-section="education" aria-labelledby="education-title">
+        <h2 id="education-title" data-i18n="education.title">Education</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3 data-i18n="education.university">University</h3>
+            <p data-i18n="education.universityDetail">KBTU, Bachelor's degree, 3rd year. Major: Computer Systems and Software.</p>
+          </li>
+          <li class="card">
+            <h3 data-i18n="education.school">High school</h3>
+            <p data-i18n="education.schoolDetail">Joo high school, Almaty.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="subjects" data-section="subjects" aria-labelledby="subjects-title">
+        <h2 id="subjects-title" data-i18n="subjects.title">Completed subjects</h2>
+        <ul class="chips">
+          <li data-i18n="subjects.oop">Object-Oriented Programming</li>
+          <li data-i18n="subjects.pp1">Programming Principles I</li>
+          <li data-i18n="subjects.pp2">Programming Principles II</li>
+        </ul>
+      </section>
+
+      <section id="activities" data-section="activities" aria-labelledby="activities-title">
+        <h2 id="activities-title" data-i18n="activities.title">Hobbies and activities</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3 data-i18n="activities.hobbiesTitle">Hobbies</h3>
+            <p data-i18n="activities.hobbies">Illustrating and drawing, swimming, listening to music.</p>
+          </li>
+          <li class="card">
+            <h3 data-i18n="activities.achievementTitle">Achievement</h3>
+            <p data-i18n="activities.achievement">1st place in a local swimming competition.</p>
+          </li>
+          <li class="card">
+            <h3 data-i18n="activities.extraTitle">Extracurricular activity</h3>
+            <p data-i18n="activities.extra">Swimming.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="projects" data-section="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Snake</h3>
+            <p data-i18n="projects.snake">A Snake game written in Python.</p>
+            <a class="card-link" href="https://github.com/iskander385/lab10snake" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewOnGithub">View on GitHub</a>
+          </li>
+          <li class="card">
+            <h3>Tetris</h3>
+            <p data-i18n="projects.tetris">A Tetris game written in Python.</p>
+            <a class="card-link" href="https://github.com/iskander385/TETRIS" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewOnGithub2">View on GitHub</a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="plans" data-section="plans" aria-labelledby="plans-title">
+        <h2 id="plans-title" data-i18n="plans.title">Future plans</h2>
+        <p class="plans-text" data-i18n="plans.text">I plan to pursue a Master's degree abroad in Canada, work in a backend-related role while studying, and keep improving my Java and C# skills.</p>
+      </section>
+
+      <section id="contact" data-section="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.text">The best way to reach me is by email:</p>
+        <p><a class="mail-link" href="mailto:i_sabalakov@kbtu.kz">i_sabalakov@kbtu.kz</a></p>
+      </section>
+
+      <section id="privacy" data-section="privacy" aria-labelledby="privacy-title" class="privacy">
+        <h2 id="privacy-title" data-i18n="privacy.title">Privacy statement</h2>
+        <p data-i18n="privacy.text">This page shows only information that is safe to publish. No other individuals are named or pictured, and no private documents or grades are shown. This section explains what is public on this site: everything above is shared intentionally by me.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer.text">© Sabalakov Iskander, personal portfolio</p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
