@@ -4,15 +4,14 @@
 
 - Name: Sabalakov Iskander
 - Student ID: 24B031093
-- Group: Tue, 13 - 16 (must match exactly one of the three accepted values on the submission
-  form: "Tue, 13 - 16", "Tue, 16 - 19", "Thu, 14 - 17")
+- Group: Tue, 13 - 16
 - GitHub: https://github.com/iskander385
 
 ## Links
 
-- Live site: https://24B031093.freedev.app _(fill in once the InfinityFree subdomain is created)_
+- Live site: https://i-sabalakov.free.nf
 - Repository: https://github.com/iskander385/tsis01-24B031093
-- Vibe-coding project: Bolt.new. _(Fill in the project URL once created.)_
+- Vibe-coding project: https://bolt.new/p/73463164
 
 ## Scope
 
